@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://williamgao777-maker.github.io/exsmart-auto-insights/sitemap.xml
